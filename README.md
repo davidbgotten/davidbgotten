@@ -1,9 +1,9 @@
-<img src="./assets/header.svg" width="100%" alt="David Gotten. Computer engineering student at HVL. Security, cloud and backend.">
+<img src="./assets/header.svg" width="100%" alt="David Gotten. Computer engineering student at HVL. Development, cloud and security.">
 
 <sub>Each dot is a domain someone could register to imitate example.com. The yellow ones use look-alike characters. My <a href="https://github.com/davidbgotten/domain-typosquat-monitor">domain monitor</a> generated all 95.</sub>
 
-Based in Bergen and Sandnes, Norway. Graduating in June 2027.<br>
-[LinkedIn](https://www.linkedin.com/in/david-gotten-0753a1397/) · [TryHackMe](https://tryhackme.com/p/Gotten)
+Based in Bergen and Sandnes, Norway. Graduating in June 2027, and looking for a job in development, cloud and operations, or security.<br>
+**[davidbgotten.github.io](https://davidbgotten.github.io/)** · [LinkedIn](https://www.linkedin.com/in/david-gotten-0753a1397/) · [TryHackMe](https://tryhackme.com/p/Gotten)
 
 ## Catching phishing domains early
 
